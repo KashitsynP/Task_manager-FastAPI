@@ -46,7 +46,7 @@
 
 1. **Клонируйте репозиторий:**
 ```bash
-git clone <repository-url>
+git clone https://github.com/KashitsynP/Task_manager-FastAPI.git
 cd task-manager
 ```
 
@@ -251,7 +251,7 @@ task-manager/
 │   ├── core/                   # Основные настройки
 │   │   ├── __init__.py
 │   │   └── config.py           # Конфигурация приложения
-│   └── models/                  # Pydantic модели
+│   └── models/                 # Pydantic модели
 │       ├── __init__.py         # Экспорт схем
 │       └── schemas.py          # Pydantic схемы
 ├── tests/
@@ -298,7 +298,7 @@ task-manager/
 - `PORT` - Порт для запуска сервера
 
 **Безопасность:**
-- `SECRET_KEY` - Секретный ключ для приложения (обязательно изменить!)
+- `SECRET_KEY` - Секретный ключ для приложения
 
 **База данных:**
 - `POSTGRES_HOST` - Хост PostgreSQL
